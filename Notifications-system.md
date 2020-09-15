@@ -1,6 +1,4 @@
-# Notifications system
-
-GodsEye has two different notification systems
+# Notifications
 
 
 ## Verbose
