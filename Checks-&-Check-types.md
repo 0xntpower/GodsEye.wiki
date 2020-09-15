@@ -24,4 +24,4 @@ Example check(Killaura):
   - TypeB -> check if the player is slowing down after hitting the player (KeepSprint) - **still working**
   - TypeC -> check if the player's cps is above too high - **still working**
 
-Meaning we still can detect Killaura and now without any false positives, the detection will be weaker after all we have disabled one of the detections, so then the smartest step would be to go to the issue tracker and report about the problem so TypeA will be fixed in the next update so we will still be able to enable it and use it
+Meaning we still can detect Killaura and now without any false positives, the detection will be weaker after all we have disabled one of the detections, so then the smartest step would be to go to the issue tracker and report about the problem so TypeA will be fixed in the next update so we will still be able to enable it and use it in the next versions
