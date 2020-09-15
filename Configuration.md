@@ -2,6 +2,13 @@ GodsEye has two configuration files, the checks.yml file, and the config.yml fil
 
 
 # checks.yml
+
+### Login checks activation delay: X
+This setting should be set to the number of seconds GodsEye needs to wait before starting to check the player after he logged in
+
+### Disabled_Worlds: [<lobbyWorldName>, <NotherWorldName>]
+Every world in that list will not be checked by GodsEye
+
 As its name suggests, the checks.yml is the file where you configure GodsEye's checks and detections(also known as check-types), the checks configuration have a pretty simple and repetitive structure
 <CheckName>:
   Check: Enabled
