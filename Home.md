@@ -15,5 +15,5 @@ Wiki Pages, choose the subject your most interested of ->
 * [Checks & Check types](https://github.com/Nort721/GodsEye-Issues/wiki/Checks-&-Check-types)
 * Commands
 * [Notifications system](https://github.com/Nort721/GodsEye-Issues/wiki/Notifications-system)
-* Punishment system
+* [Punishment system](https://github.com/Nort721/GodsEye-Issues/wiki)
 * Developer API
