@@ -26,3 +26,22 @@ As its name suggests, the checks.yml is the file where you configure GodsEye's c
 You can use this setting to either Enable or Disable this whole check
 
 ### Max violations: X
+The max violations decide how many times the player needs to fail the check before GodsEye punishes the player
+
+### Cancel: Enabled
+The cancel setting decides if GodsEye should cancel actions that are detected as cheating, for example, if a player hits another player from an illegal amount of reach, and the cancel setting is enabled the hit will be canceled and will deal 0 damage if the player runs too fast it would teleport him back...
+
+### Cancel violations
+The cancel violations are the number of times the player should fail that checks before starting to cancel the player's actions, this setting is useful to prevent random lag backs if the player failed the because of lag which might rarely happen (normally won't happen but just in case, extra leniency is always good)
+
+### Type/A/B/C/..
+Detections(Also known as check-types) you can enable and disable specific detections of the check, this is useful if a check is unstable or maybe even falsing, you will be able to disable the specific detection that falses instead of disabling the whole check
+
+### Alert-violations
+This configuration option is used to decide when GodsEye should send alert notification, the numbers in the list are the number of times the player need to fail the check for an alert to be sent
+
+### Kick player
+This setting can be set Enabled or Disabled, basically decides if this specific check should kick players when they reach max violations or not kick them at all
+
+### Ban player
+This setting can be set Enabled or Disabled, basically decides if this specific check should ban players when they reach max violations or not ban them at all
