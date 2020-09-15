@@ -10,6 +10,7 @@ This setting should be set to the number of seconds GodsEye needs to wait before
 ### Disabled_Worlds: [lobbyWorldName, NotherWorldName]
 Every world in that list will not be checked by GodsEye
 
+### Checks settings
 the checks configuration have a pretty simple and repetitive structure
 <CheckName>:
   Check: Enabled
