@@ -22,3 +22,15 @@ developers can use the GodsEyeAPI class to call the following static methods
 - public static int getViolationLevel(Player p, CheckType t)
 - public static void setViolationsLevel(Player p, CheckType t, int amount)
 - getPluginVersion()
+
+
+## Events
+
+### GodsEyePlayerViolationEvent
+called every time a verbose notification is sent (every time a player fails a check)
+
+### GodsEyePunishPlayerEvent
+called every time a player is punished (kicked or banned)
+
+### GodsEyeAlertEvent
+called every time an alert notification is sent (every configurable amount of times the player fails)
