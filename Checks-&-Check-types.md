@@ -5,7 +5,7 @@
 GodsEye's checks are the programs that responsible for checking the player's activity, the players are checked for every action they do, moving, hitting players, getting damaged, eating, even when standing in place there are checks that constantly run and analyze the information sent to the server by the player's client, every check can be configured in the configuration file (the checks.yml file) and is responsible for running its own **check types** since there are a lot of ways to check if a player is using a specific hack or doing a specific legitimate activity, every check has multiple check types
 
 ## What are check types?
-Check types are what actually analyses the player's activity, you can think of it like making a sandwich while the check is the bread on top and the bottom and the check types are the fillings between the bread, the check types exist because often there are more than one way to detect a specific cheat
+Check types are what actually analyses the player's activity, you can think of it like making a sandwich while the check is the bread on top and bottom and the check types are the fillings between the bread, the check types exist because often there is more than one way to detect a specific cheat
 
 Example check:
 Killaura:
