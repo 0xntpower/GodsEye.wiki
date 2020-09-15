@@ -13,7 +13,6 @@ When reading the wiki take into account that we might take longer than normal to
 Wiki Pages, choose the subject your most interested of ->
 * Configuration
 * [Checks & Check types](https://github.com/Nort721/GodsEye-Issues/wiki/Checks-&-Check-types)
-* Commands
 * [Notifications system](https://github.com/Nort721/GodsEye-Issues/wiki/Notifications-system)
 * [Punishment system](https://github.com/Nort721/GodsEye-Issues/wiki)
 * Developer API
