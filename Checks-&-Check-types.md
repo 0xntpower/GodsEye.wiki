@@ -22,7 +22,7 @@ Other than checking different characteristic of the same cheat, and making the c
 
 Example check:
 Killaura:
-  **- _TypeA -> check if the player is looking at the entity that he is hitting_ - disabled**
+  - _TypeA -> **check if the player is looking at the entity that he is hitting_ - disabled**
   - TypeB -> check if the player is slowing down after hitting the player (KeepSprint)
   - TypeC -> check if the player's cps is above too high
 etc
