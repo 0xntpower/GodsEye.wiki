@@ -1,5 +1,3 @@
-# Punishments
-
 The GodsEye punishment system is very simple and effective, GodsEye allows you to run whatever command you want to run when the player should be kick and banned meaning GodsEye is compatible with every third-party punishment system in existence, you just need to put the kick and ban commands of the third party punishment system in GodsEye's config file and your good to go, by default GodsEye uses Minecraft's normal kick and ban commands
 
 ## BanEffects
