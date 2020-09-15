@@ -19,11 +19,10 @@ In this example you can see the idea, basically, every check types checks a spec
 ### What check types are useful for?
 Other than checking different characteristic of the same cheat, and making the code of each detection shorter and cleaner, detections are also useful because if one detection falses, you can disable that specific detection and still have the rest of the check work, for example, lets go to the killaura check we have above, let's say that TypeA falses for players that have above 200 ping so we decide to disable only TypeA specifically, we will still have the rest of the detections working
 
-Example check:
-Killaura:
-  - _TypeA -> **check if the player is looking at the entity that he is hitting_ - disabled**
-  - TypeB -> check if the player is slowing down after hitting the player (KeepSprint)
-  - TypeC -> check if the player's cps is above too high
+Example check(Killaura):
+  - _TypeA -> check if the player is looking at the entity that he is hitting_ - **disabled**
+  - TypeB -> check if the player is slowing down after hitting the player (KeepSprint) - still working
+  - TypeC -> check if the player's cps is above too high - still working
 etc
 
 Meaning we still can detect Killaura and now without any false positives, the detection will be weaker after all we have disabled one of the detections, so then the smartest step would be to go to the issue tracker and report about the problem so TypeA will be fixed in the next update so we will still be able to enable it and use it
