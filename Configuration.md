@@ -1,4 +1,3 @@
-# Configuration
 GodsEye has two configuration files, the checks.yml file, and the config.yml file, this section will focus on the checks.yml file since the config.yml file is pretty self-explanatory and simple to use
 
 
