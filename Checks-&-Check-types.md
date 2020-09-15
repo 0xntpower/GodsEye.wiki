@@ -7,8 +7,7 @@ GodsEye's checks are the programs that responsible for checking the player's act
 ## What are check types?
 Check types are what actually analyses the player's activity, you can think of it like making a sandwich while the check is the bread on top and bottom and the check types are the fillings between the bread, the check types exist because often there is more than one way to detect a specific cheat
 
-Example check:
-Killaura:
+Example check(Killaura):
   - TypeA -> check if the player is looking at the entity that he is hitting
   - TypeB -> check if the player is slowing down after hitting the player (KeepSprint)
   - TypeC -> check if the player's cps is above too high
