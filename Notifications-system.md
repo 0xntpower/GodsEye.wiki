@@ -1,5 +1,4 @@
-# Notifications
-
+The notifications system is built out of two kinds of notifications
 
 ## Verbose
 The verbose system shows every flag that gets set off in the AntiCheat, meaning every time a player fails a check you will be alerted however when you join a server the verbose system will be disabled by default meaning you have to enable it to see the notifications from it, the reason it's disabled by default is that the alerts are setoff very fast and will spam your chat, this system is used mostly for testing and development and less for moderation
