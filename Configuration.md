@@ -33,7 +33,7 @@ the checks configuration have a pretty simple and repetitive structure
 **Check: Enabled/Disabled**
 You can use this setting to either Enable or Disable this whole check
 
-**Max violations: X**
+**Max violations: X**\n
 The max violations decide how many times the player needs to fail the check before GodsEye punishes the player
 
 **Cancel: Enabled**
