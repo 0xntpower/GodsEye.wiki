@@ -11,9 +11,9 @@ When reading the wiki take into account that we might take longer than normal to
 
 
 Wiki Pages, choose the subject your most interested of ->
-Configuration
-Checks & Check types
-Commands
-Notifications system
-Punishment System
-Developer API
+* Configuration
+* Checks & Check types
+* Commands
+* Notifications system
+* Punishment System
+* Developer API
