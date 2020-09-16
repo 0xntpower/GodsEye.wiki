@@ -3,6 +3,7 @@ There are multiple ways you can configure GodsEye to make cleaning hackers from 
 
 # Ghost configuration
 The idea of the ghost configuration is to make GodsEye completely invisible to the players, that means that any features of GodsEye that affect gameplay need to be disabled, in the checks.yml file these settings are called cancel/canceling, means canceling the illegal activities that happened
+
 ![Speed cancel setting](https://i.imgur.com/b1s101L.png)
 
 ![criticals cancel setting](https://i.imgur.com/erDSPeM.png)
