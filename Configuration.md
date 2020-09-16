@@ -30,13 +30,13 @@ the checks configuration have a pretty simple and repetitive structure
   Kick player: Enabled
   Ban player: Disabled
 
-### Check: Enabled/Disabled
+### Check
 You can use this setting to either Enable or Disable this whole check
 
-### Max violations: X
+### Max violations
 The max violations decide how many times the player needs to fail the check before GodsEye punishes the player
 
-### Cancel: Enabled
+### Cancel: Enabled/Disabled
 The cancel setting decides if GodsEye should cancel actions that are detected as cheating, for example, if a player hits another player from an illegal amount of reach, and the cancel setting is enabled the hit will be canceled and will deal 0 damage if the player runs too fast it would teleport him back...
 
 ### Cancel violations
