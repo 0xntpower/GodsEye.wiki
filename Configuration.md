@@ -30,6 +30,8 @@ the checks configuration have a pretty simple and repetitive structure
   Kick player: Enabled
   Ban player: Disabled
 
+![check structure](https://i.imgur.com/lCQp6Ck.png)
+
 ### Check
 You can use this setting to either Enable or Disable this whole check
 
