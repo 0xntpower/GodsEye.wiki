@@ -11,25 +11,7 @@ This setting should be set to the number of seconds GodsEye needs to wait before
 [lobbyWorldName, NotherWorldName] Every world in that list will not be checked by GodsEye
 
 ## Checks settings
-the checks configuration have a pretty simple and repetitive structure
-<CheckName>:
-  Check: Enabled
-  Max violations: X
-  Cancel: Enabled
-  Cancel violations: X
-  TypeA: Enabled
-  TypeB: Enabled
-  TypeC: Enabled
-  TypeD: Enabled
-  TypeE: Enabled
-  TypeF: Enabled
-  Alert violations:
-    - 5
-    - 13
-    - 18
-  Kick player: Enabled
-  Ban player: Disabled
-
+the check's configuration has a pretty simple and repetitive structure:
 ![check structure](https://i.imgur.com/lCQp6Ck.png)
 
 ### Check
