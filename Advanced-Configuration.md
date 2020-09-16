@@ -19,8 +19,10 @@ If you are going to make this kind of config, this means that in cases of false 
 
 
 # Moderation based configuration
-This kind of configuration heavily relies on your moderation team, unless you have got a very big and dedicated moderation team you shouldn't use this tactic, this tactic is meant to allow for 0% false positives because the one that is actually going to ban the player is your staff team, for this tactic you want to disable kicking and banning for all of the checks in the checks.yml file, then you want to disable all of the settings called to cancel for all of the checks (the cancel setting is explain more in the ghost config above), by allowing the players to use cheats and not prevent the cheats it would be way easier to actually see the players hacking, flying, running super fast etc... and the player will get way more flags, 
+This kind of configuration heavily relies on your moderation team, unless you have got a very big and dedicated moderation team you shouldn't use this tactic, this tactic is meant to allow for 0% false positives because the one that is actually going to ban the player is your staff team, for this tactic you want to disable kicking and banning for all of the checks in the checks.yml file, then you want to disable all of the settings called to cancel for all of the checks (the cancel setting is explain more in the ghost config above), by allowing the players to use cheats and not prevent the cheats it would be way easier to actually see the players hacking, flying, running super fast, etc... and the player will get way more flags, 
 
 your staff will see the flags and quick teleport vanished to the player to actually see him hacking, in a few seconds your staff will verify that the player is hacking and will ban him, 
 
-this tactic is good because uses human verification in addition to GodsEye's collected data, the downside of this is that you depend of your staff actually being online which lets face it, don't always happen
+this tactic is good because uses human verification in addition to GodsEye's collected data, the downside of this is that you depend on your staff actually being online which let's face it, don't always happen
+
+This tactic basically makes GodsEye become your advanced alerting system, and like any other has its own advantages and disadvantages
