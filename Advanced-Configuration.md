@@ -16,3 +16,11 @@ If you are going to make this kind of config, this means that in cases of false 
 ### Pros and Cons
 **The advantage** of using that method is that you are going to ban way more hackers and ban them fast and it will be very very hard to know which settings are bypassing and which don't especially if you enable ban waves and make them ban once a day or once a week.
 **The drawback** of using this however is that you basically disable all of GodsEye's cheat prevention systems and basically let the players freely cheat and have an advantage in games until GodsEye decides to ban them
+
+
+# Moderation based configuration
+This kind of configuration heavily relies on your moderation team, unless you have got a very big and dedicated moderation team you shouldn't use this tactic, this tactic is meant to allow for 0% false positives because the one that is actually going to ban the player is your staff team, for this tactic you want to disable kicking and banning for all of the checks in the checks.yml file, then you want to disable all of the settings called to cancel for all of the checks (the cancel setting is explain more in the ghost config above), by allowing the players to use cheats and not prevent the cheats it would be way easier to actually see the players hacking, flying, running super fast etc... and the player will get way more flags, 
+
+your staff will see the flags and quick teleport vanished to the player to actually see him hacking, in a few seconds your staff will verify that the player is hacking and will ban him, 
+
+this tactic is good because uses human verification in addition to GodsEye's collected data, the downside of this is that you depend of your staff actually being online which lets face it, don't always happen
