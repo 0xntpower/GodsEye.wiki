@@ -16,3 +16,4 @@ Wiki Pages, choose the subject your most interested of ->
 * [Notifications system](https://github.com/Nort721/GodsEye-Issues/wiki/Notifications-system)
 * [Punishment system](https://github.com/Nort721/GodsEye-Issues/wiki)
 * [Developer API](https://github.com/Nort721/GodsEye-Issues/wiki/Developer-API)
+* [Advanced Configuration](https://github.com/Nort721/GodsEye-Issues/wiki/Advanced-Configuration)
