@@ -11,7 +11,8 @@ This setting should be set to the number of seconds GodsEye needs to wait before
 [lobbyWorldName, NotherWorldName] Every world in that list will not be checked by GodsEye
 
 ## Checks settings
-the check's configuration has a pretty simple and repetitive structure:
+the check's configuration has a pretty simple and repetitive structure
+
 ![check structure](https://i.imgur.com/lCQp6Ck.png)
 
 ### Check
