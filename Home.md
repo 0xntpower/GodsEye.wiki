@@ -5,7 +5,7 @@ This wiki will have more advanced explanations about GodsEyes features and limit
 
 
 ## Wiki relevance
-**Last updated for -> GodsEye Build 38 RELEASE**
+**Last updated for -> GodsEye Build 45 RELEASE**
 
 When reading the wiki take into account that we might take longer than normal to update the wiki after an update, so some of the things that are explained here might not be relevant to the version you are running, before reading make sure that the version above is the version you use, you can also read this wiki and then read the update logs on SpigotMC to know which information is outdated and which isn't and basically fill-up the gaps yourself
 
