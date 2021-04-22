@@ -10,22 +10,24 @@ This setting should be set to the number of seconds GodsEye needs to wait before
 ### Disabled_Worlds 
 [lobbyWorldName, NotherWorldName] Every world in that list will not be checked by GodsEye
 
-## Checks settings
-the check's configuration has a pretty simple and repetitive structure
+### SetBack-System
+What the hell is that? The setback system will help to create the last location of the user to teleport him back when the max flags at the prevent setting will be reached.
 
-![check structure](https://i.imgur.com/lCQp6Ck.png)
+## Checks settings
+The check's configuration has a pretty simple and repetitive structure.
+You can find it here: https://pastebin.com/NwYbvZj4
 
 ### Check
 You can use this setting to either Enable or Disable this whole check
 
-### Max violations
-The max violations decide how many times the player needs to fail the check before GodsEye punishes the player
+### Max Flags
+The max flags decide how many times the player needs to fail the check before GodsEye punishes the player
 
-### Cancel: Enabled/Disabled
-The cancel setting decides if GodsEye should cancel actions that are detected as cheating, for example, if a player hits another player from an illegal amount of reach, and the cancel setting is enabled the hit will be canceled and will deal 0 damage if the player runs too fast it would teleport him back...
+### Prevent: Enabled/Disabled
+The prevent setting decides if GodsEye should cancel actions that are detected as cheating, for example, if a player hits another player from an illegal amount of reach, and the cancel setting is enabled the hit will be canceled and will deal 0 damage if the player runs too fast it would teleport him back...
 
-### Cancel violations
-The cancel violations are the number of times the player should fail that checks before starting to cancel the player's actions, this setting is useful to prevent random lag backs if the player failed the because of lag which might rarely happen (normally won't happen but just in case, extra leniency is always good)
+### Prevent Flags
+The number of flags that the player needs to achieve to cancel the action
 
 ### Type/A/B/C/..
 Detections(Also known as check-types) you can enable and disable specific detections of the check, this is useful if a check is unstable or maybe even falsing, you will be able to disable the specific detection that falses instead of disabling the whole check
